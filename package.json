@@ -8,6 +8,8 @@
   },
   "scripts": {
     "sources": "node support/sources.mjs",
+    "demo": "node bin/demo.mjs",
+    "serve": "node bin/serve.mjs",
     "test": "node --test"
   }
 }
