@@ -1,0 +1,23 @@
+{
+  "trust": {
+    "desk-main": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAshZgIlMwMACCAf/iUoM1JTbRQIAAAhYlbNefjO9tJ14=\n-----END PUBLIC KEY-----\n",
+    "desk-spare": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAb8O5makbVUSBE4E/PmP+iAX/rA6dwh3pyK0e7uGxojo=\n-----END PUBLIC KEY-----\n"
+  },
+  "entries": [
+    {
+      "issuer": "desk-main",
+      "payload": "eyJpc3MiOiJkZXNrLW1haW4iLCJ1bml0Ijoidm9sdGEtMSIsImludGVudCI6InBvd2VyLTEiLCJhdCI6MjIsImtpbmQiOiJkZXZpY2VfYWNjZXB0ZWQifQ",
+      "signature": "v5R3-MT9XqqeALms9F2gQyVEhBlHh6aQcyNgiCHUNchRAO_bGs-X56TQFZOIZaACs7aPXWoES1576IT4m9gyDg"
+    },
+    {
+      "issuer": "desk-spare",
+      "payload": "eyJpc3MiOiJkZXNrLXNwYXJlIiwidW5pdCI6InZvbHRhLTIiLCJpbnRlbnQiOiJwb3dlci0yIiwiYXQiOjMwLCJraW5kIjoibm90X29ic2VydmVkIn0",
+      "signature": "uNSvh3q_zXhKxxP1ZYZ3LtZDZuE0UveyfNWQqRgbW6ijp7PNSOxDZ_WDywsBV4ZoMXuAgkxxkDDy8565eQ3dBQ"
+    },
+    {
+      "issuer": "desk-main",
+      "payload": "eyJpc3MiOiJkZXNrLW1haW4iLCJ1bml0Ijoidm9sdGEtMSIsImludGVudCI6InBvd2VyLTEiLCJhdCI6MzQsImtpbmQiOiJwb3dlcmVkX29mZiJ9",
+      "signature": "26_M905N9mvpwK4vJuYUQ6TgNLzJtSozvzRn6emCWkZDtp9tjeQ9Dt2xMitvwzYnWgcqVxsr27B5uHNy47UQDQ"
+    }
+  ]
+}

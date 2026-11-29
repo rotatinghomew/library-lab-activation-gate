@@ -1,0 +1,50 @@
+{
+  "course": "electric-17",
+  "site": "south",
+  "required_modes": [
+    "prepare",
+    "guarded"
+  ],
+  "roles": [
+    {
+      "person": "liao",
+      "role": "presenter",
+      "site": "west",
+      "substitution": "electric-17"
+    },
+    {
+      "person": "qi",
+      "role": "guard",
+      "site": "south",
+      "units": [
+        "volta-1"
+      ]
+    },
+    {
+      "person": "zhu",
+      "role": "guard",
+      "site": "south",
+      "units": [
+        "volta-1",
+        "volta-2"
+      ]
+    }
+  ],
+  "presence": [
+    {
+      "person": "qi",
+      "kind": "arrive",
+      "at": 18
+    },
+    {
+      "person": "qi",
+      "kind": "leave",
+      "at": 26
+    },
+    {
+      "person": "zhu",
+      "kind": "arrive",
+      "at": 29
+    }
+  ]
+}

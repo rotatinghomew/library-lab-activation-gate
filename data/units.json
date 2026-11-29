@@ -1,0 +1,46 @@
+{
+  "registry": [
+    {
+      "unit": "volta-1",
+      "model": "V01",
+      "site": "south",
+      "reader": "desk-main"
+    },
+    {
+      "unit": "volta-2",
+      "model": "V01",
+      "site": "south",
+      "reader": "desk-spare"
+    }
+  ],
+  "reports": [
+    {
+      "unit": "volta-1",
+      "intent": "power-1",
+      "at": 21,
+      "kind": "not_observed",
+      "reader": "desk-main"
+    },
+    {
+      "unit": "volta-1",
+      "intent": "power-1",
+      "at": 22,
+      "kind": "device_accepted",
+      "reader": "desk-main"
+    },
+    {
+      "unit": "volta-2",
+      "intent": "power-2",
+      "at": 30,
+      "kind": "not_observed",
+      "reader": "desk-spare"
+    },
+    {
+      "unit": "volta-1",
+      "intent": "power-1",
+      "at": 34,
+      "kind": "powered_off",
+      "reader": "desk-main"
+    }
+  ]
+}
